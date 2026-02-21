@@ -1,3 +1,4 @@
+export const runtime = "nodejs";
 import { chatSession } from "@/configs/AiModel";
 console.log("API KEY:", process.env.GEMINI_API_KEY);
 

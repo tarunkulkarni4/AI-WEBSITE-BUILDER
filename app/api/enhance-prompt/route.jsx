@@ -1,3 +1,4 @@
+export const runtime = "nodejs";
 import { chatSession } from "@/configs/AiModel";
 import Prompt from "@/data/Prompt";
 
